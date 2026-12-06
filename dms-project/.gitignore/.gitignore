@@ -1,0 +1,24 @@
+
+# Secret configuration
+.env
+.env.*
+config.php
+secrets.json
+
+# Database backups
+*.sql
+*.db
+*.sqlite
+
+# Private documents
+private/
+confidential/
+uploads/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Dependencies and build files
+node_modules/
+dist/
